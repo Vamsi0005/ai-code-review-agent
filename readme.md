@@ -39,7 +39,7 @@ AI Code Reviewer is a web application that allows users to submit code and recei
 ### 1️⃣ Clone the Repository
 
 ```sh
-git clone https://github.com/abdul-wahab619/ai-code-reviewer.git
+git clone https://github.com/Vamsi0005/ai-code-review-agent
 cd ai-code-reviewer
 ```
 
